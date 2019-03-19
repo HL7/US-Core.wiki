@@ -72,11 +72,18 @@ Implementation Notes: Fetches a bundle of all DocumentReference resources for th
 
 **Searching documents using the $docref operation:**
 
-Functional behavior of Server when responding to the $docref operation:
+new>>>>
+This operation differs from the above query in that:
 
-SHALL be **new>>>capable of returning<<<new** at least a reference to CCD document, if available, but MAY provide references to other document types as well.
-If a context date range is supplied the server SHOULD provide references to any document that falls within the date range
-If no date range is supplied, then the server SHALL provide references to last or current encounter
+1. In addition to all references for *existing documents*, the returned DocumentReference may reference virtual documents that are generated on demand when the location provided by the `DocumentReference.content.attachment.url` is accessed.
+1. If not otherwise specified, the returned DocumentReference provides the url for the most current CCD by default
+<<<<new
+
+_move to conformance >>>>_
+_SHALL be **new>>>capable of returning<<<new** at least a reference to CCD document, if available, but MAY provide references to other document types as well._
+_If a context date range is supplied the server SHOULD provide references to any document that falls within the date range_
+_If no date range is supplied, then the server SHALL provide references to last or current encounter_
+_<<<<move to conformance_
 
 `GET [base]/DocumentReference/$docref?patient=[id]`
 
