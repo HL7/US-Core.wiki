@@ -1,3 +1,5 @@
+* for how these lists were created see this cool [Jupyter Lab](https://github.com/Healthedata1/MyNotebooks/blob/master/SD-Summary-maker/binding_summary_maker.ipynb)
+
 ## Sample Summary Markdown Template...
 
 - [All Required Coded Elements](#all-required-coded-elements)
