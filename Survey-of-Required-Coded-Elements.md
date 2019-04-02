@@ -1,6 +1,8 @@
 ## Sample Summary Markdown Template...
 
 [All Required Coded Elements](#all-required-coded-elements)
+[All Max Bindings For Required Coded Elements](#all-max-bindings-for-required-coded-elements)
+[All Required Bindings for Required Coded Elements](#all-required-bindings-for-required-coded-elements)
 
 ### All Required Coded Elements:
 
