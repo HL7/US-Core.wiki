@@ -6,8 +6,14 @@
 
 
 1. **[CareTeam.status](https://build.fhir.org/ig/HL7/US-Core-R4/StructureDefinition-us-core-careteam-definitions.html#CareTeam.status)** 
-   - **required**
-   - http://hl7.org/fhir/ValueSet/care-team-status
+  - **required**
+  - http://hl7.org/fhir/ValueSet/care-team-status
+    (
+    proposed, 
+    active, 
+    suspended, 
+    inactive, 
+    entered-in-error)
 1. **[CareTeam.participant.role](https://build.fhir.org/ig/HL7/US-Core-R4/StructureDefinition-us-core-careteam-definitions.html#CareTeam.participant.role)** 
   - extensible
   - max binding = true
