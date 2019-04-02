@@ -1,5 +1,7 @@
 ## Sample Summary Markdown Template...
 
+[All Required Coded Elements](#all-required-coded-elements)
+
 ### All Required Coded Elements:
 
 
