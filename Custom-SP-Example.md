@@ -56,7 +56,7 @@ Note:
 			"extension": [
 				{
 					"url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-					"valueCode": "SHOULD"
+					"valueCode": "MAY"
 				}
 			]
 		},
@@ -65,7 +65,7 @@ Note:
 			"extension": [
 				{
 					"url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-					"valueCode": "SHOULD"
+					"valueCode": "MAY"
 				}
 			]
 		},
@@ -78,21 +78,21 @@ Note:
 			"extension": [
 				{
 					"url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-					"valueCode": "SHOULD"
+					"valueCode": "MAY"
 				}
 			]
 		}, {
 			"extension": [
 				{
 					"url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-					"valueCode": "SHOULD"
+					"valueCode": "MAY"
 				}
 			]
 		}, {
 			"extension": [
 				{
 					"url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
-					"valueCode": "SHOULD"
+					"valueCode": "MAY"
 				}
 			]
 		}
