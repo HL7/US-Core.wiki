@@ -3,6 +3,7 @@ SP Example incorporating  [Expectation Extension](http://hl7.org/fhir/StructureD
 Note:
 
 1.  derived from FHIR core SP
+1.  Publish artifact in US Core IG
 1.  Unless otherwise specified in existing US Core narrative as SHALL or SHOULD, default expectations MAY or SHOULD  ( TBD )
 ~~~json
 {
