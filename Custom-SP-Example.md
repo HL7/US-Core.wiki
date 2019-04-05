@@ -1,5 +1,5 @@
 SP Example incorporating  [Expectation Extension](http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation) to indicate support for `multipleOr`,`multipleAnd`, and `modifiers` for the Patient SearchParameter `family` 
-~~~
+~~~json
 {
 	"fullUrl": "http://hl7.org/fhir/SearchParameter/individual-given",
 	"resource": {
@@ -44,8 +44,8 @@ SP Example incorporating  [Expectation Extension](http://hl7.org/fhir/StructureD
 		"expression": "Patient.name.given | Practitioner.name.given",
 		"xpath": "f:Patient/f:name/f:given | f:Practitioner/f:name/f:given",
 		"xpathUsage": "normal",
-		"multipleOr": true,
-		"_multipleOr": {
+		"multipleOr": true, //add extension here to indicate expectations
+		"_multipleOr": { 
 			"extension": [
 				{
 					"url": "http://hl7.org/fhir/StructureDefinition/capabilitystatement-expectation",
@@ -53,7 +53,7 @@ SP Example incorporating  [Expectation Extension](http://hl7.org/fhir/StructureD
 				}
 			]
 		},
-		"multipleAnd": true,
+		"multipleAnd": true,   //add extension here to indicate expectations
 		"_multipleAnd": {
 			"extension": [
 				{
@@ -65,7 +65,7 @@ SP Example incorporating  [Expectation Extension](http://hl7.org/fhir/StructureD
 		"modifier": [
 			"missing", "exact", "contains"
 		]
-	},
+	},   //add extension here to indicate expectations
 	"_modifier": [
 		{
 			"extension": [
