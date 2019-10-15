@@ -1,6 +1,6 @@
 <!-- ************ NOTE TO BALLOTERS ************-->
 
-_DRAFT :links are preliminary ... reference to trackers incomplete..._
+*DRAFT :links are preliminary ...reference to trackers incomplete...*
 
 In order meet the proposed ONC [U.S. Core Data for Interoperability (USCDI)] regulatory requirements for access to patient data, this STU Update of the US Core Implementation Guide has added new content. Structured Documents and the [Argonaut Project Team](https://argonautwiki.hl7.org/Argonaut_2019_Projects#Argonaut_R4) have spent the last several months reviewing, testing and providing invaluable feedback on these and other topics including most notably:
 
